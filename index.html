@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f5f4ef" />
+  <title>Tarangini Packaging — a 1-minute business story</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#top"><span class="brand-mark">T</span> Filing story <span class="brand-tag">1 MINUTE READ</span></a><a class="top-link" href="#data-issues">Data quality <span aria-hidden="true">↗</span></a></header>
+  <main id="top">
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span> COMPANY SNAPSHOT · 2016–2025</div>
+      <h1>From first-year losses<br>to a <em>big rebound.</em></h1>
+      <p class="lede">Tarangini Packaging Private Limited grew quickly, hit a rough patch, and reported a striking recovery. But one year’s numbers don’t quite add up.</p>
+      <div class="hero-foot"><span>Based on annual filings in the supplied JSON</span><span class="fictional">Illustrative dataset · fictional company</span></div>
+    </section>
+
+    <section class="stats" aria-label="Key figures">
+      <article class="stat"><span class="stat-label">Latest reported revenue</span><strong id="latest-revenue">—</strong><span class="stat-note">FY 2024–25</span></article>
+      <article class="stat"><span class="stat-label">Latest reported profit</span><strong id="latest-profit">—</strong><span class="stat-note">FY 2024–25</span></article>
+      <article class="stat"><span class="stat-label">Reported revenue growth</span><strong id="growth">—</strong><span class="stat-note">From FY 2016–17 to 2024–25*</span></article>
+    </section>
+    <p class="caveat">*Growth compares reported figures after unit conversion. FY 2023–24 may contain a unit error; treat the trend with caution.</p>
+
+    <section class="section chart-section" id="numbers">
+      <div class="section-head"><div><div class="eyebrow">THE BIG PICTURE</div><h2>Revenue rose. Profit had a few bumps.</h2></div><div class="legend"><span><i class="legend-rev"></i> Revenue</span><span><i class="legend-profit"></i> Profit / loss</span></div></div>
+      <div class="chart-card"><div class="chart-top"><span>Reported results · ₹ lakh</span><span class="chart-hint">Tap / hover a point for details</span></div><div id="chart" class="chart-wrap" role="img" aria-label="Revenue and profit trend chart"></div><div id="chart-tip" class="chart-tip" aria-live="polite">Select a year on the chart to inspect its reported figures.</div></div>
+    </section>
+
+    <section class="section timeline-section">
+      <div class="section-head"><div><div class="eyebrow">THE JOURNEY</div><h2>A business in chapters</h2></div><p class="section-intro">The short version, year by year.</p></div>
+      <div id="timeline" class="timeline"></div>
+    </section>
+
+    <section class="section issues-section" id="data-issues">
+      <div class="section-head"><div><div class="eyebrow">READ THE FINE PRINT</div><h2>Numbers with a question mark</h2></div><span class="issue-count" id="issue-count">Issues found</span></div>
+      <p class="section-intro wide">These flags come from the JSON itself—not proof of wrongdoing. Some may be missing context, but they can distort an automated analysis if left unchecked.</p>
+      <div id="issues" class="issues-grid"></div>
+    </section>
+
+    <footer><div class="footer-brand">Tarangini Packaging <span>· Filing story</span></div><p>Source: filings.json supplied for this review. Figures are fictional and have not been independently verified.</p><a href="#top">Back to top ↑</a></footer>
+  </main>
+</body>
+</html>
